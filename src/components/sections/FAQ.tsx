@@ -54,23 +54,25 @@ export default function FAQ() {
       <div className="max-w-5xl w-full mx-auto px-6 md:px-8 relative z-10">
 
         {/* Header Block */}
-        <div className="text-center mb-14 sm:mb-16 lg:mb-20">
-          {/* Fix #5: removed animate-pulse — it is a loading indicator convention, not decoration */}
+        <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20 flex flex-col items-center">
           <div className="flex justify-center text-accent-cyan mb-4">
             <HelpCircle className="w-8 h-8" />
           </div>
-          <span className="text-xs font-mono text-accent-cyan tracking-widest uppercase">{/* FAQS */}</span>
-          {/* Fix #4: reduced mb-12 → mb-4 so the heading and description paragraph are grouped tightly */}
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight mt-4 mb-4">
-            FREQUENTLY ASKED QUESTIONS
+          <span className="text-xs font-mono text-accent-cyan tracking-widest uppercase block">// EXPLANATIONS</span>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight mt-4 mb-6 text-center leading-tight">
+            FREQUENTLY ASKED
+            <br />
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-accent-cyan via-accent-blue to-accent-purple text-glow-cyan">
+              QUESTIONS
+            </span>
           </h2>
-          <p className="editorial-p text-gray-400 max-w-[720px] mx-auto">
-            Got queries about registrations, event rules, abstracts, or campus locations? Check out our compiled answers below.
+          <p className="editorial-p text-gray-400 max-w-[720px] mx-auto text-center">
+            Find immediate details regarding team rules, hardware submissions, local accommodation, and eligibility guidelines.
           </p>
         </div>
 
-        {/* Spacious Accordions Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+        {/* Improved FAQ 2-column Accordion grid with centered layout */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10 xl:gap-12 items-stretch lg:max-w-6xl w-full mx-auto">
           {faqs.map((faq, idx) => {
             const isOpen = openIdx === idx;
             const answerId = `${faq.id}-answer`;
@@ -79,7 +81,7 @@ export default function FAQ() {
             return (
               <div
                 key={faq.id}
-                className={`glass-card rounded-[16px] border transition-all duration-300 w-full max-w-[500px] mx-auto ${
+                className={`glass-card rounded-[16px] border transition-all duration-300 w-full max-w-[500px] lg:max-w-[540px] mx-auto ${
                   isOpen
                     ? "bg-[#0b1120]/75 border-accent-cyan/20 shadow-[0_0_30px_rgba(0,243,255,0.04)]"
                     : "bg-[#0b1120]/35 border-white/5 hover:border-white/10 hover:bg-[#0b1120]/50"

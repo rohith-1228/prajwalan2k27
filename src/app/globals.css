@@ -286,6 +286,13 @@ body {
   }
 }
 
+@media (min-width: 1024px) {
+  .section-spacing {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+}
+
 .section-spacing-large {
   padding-top: 6rem;
   padding-bottom: 6rem;
@@ -295,6 +302,13 @@ body {
   .section-spacing-large {
     padding-top: 7rem;
     padding-bottom: 7rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-spacing-large {
+    padding-top: 10rem;
+    padding-bottom: 10rem;
   }
 }
 

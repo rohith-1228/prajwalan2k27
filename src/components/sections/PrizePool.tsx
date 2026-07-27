@@ -133,7 +133,7 @@ export default function PrizePool() {
         </div>
 
         {/* Dynamic Podium card layout */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12 items-start max-w-6xl mx-auto mb-20 md:mb-24">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12 lg:gap-16 xl:gap-20 items-start lg:max-w-7xl mx-auto mb-20 md:mb-24">
           {prizes.map((prize, idx) => {
             const isWinner = prize.featured;
             return (
@@ -209,9 +209,9 @@ export default function PrizePool() {
 
         {/* Special category awards */}
         {/* Fix #4: removed mt-20 — pt-24 from the border-t is the sole vertical separator */}
-        <div className="max-w-6xl mx-auto border-t border-white/5 pt-20 md:pt-24">
+        <div className="lg:max-w-7xl mx-auto border-t border-white/5 pt-20 md:pt-24">
           <h4 className="text-center text-xs font-mono tracking-widest text-accent-purple uppercase mb-16">// TRACK BOUNTIES</h4>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10 xl:gap-12">
             {tracks.map((track, idx) => (
               <motion.div
                 key={track.name}

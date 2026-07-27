@@ -223,7 +223,7 @@ export default function Timeline() {
             <CalendarRange className="w-8 h-8" />
           </div>
           <span className="text-xs font-mono text-accent-cyan tracking-widest uppercase block">// CHRONOLOGY</span>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight mt-4 mb-6 text-center leading-tight">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight mt-4 mb-6 text-center leading-tight">
             INTERACTIVE
             <br />
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-accent-cyan via-accent-blue to-accent-purple text-glow-cyan">

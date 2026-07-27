@@ -85,7 +85,7 @@ export default function Testimonials() {
       {/* Background blurs */}
       <div className="absolute top-[20%] right-[-15%] w-[45vw] h-[45vw] rounded-full aurora-blur-1 opacity-15 pointer-events-none" />
 
-      <div className="max-w-4xl mx-auto relative z-10">
+      <div className="max-w-4xl lg:max-w-5xl mx-auto relative z-10">
         {/* Header Block */}
         <div className="text-center mb-16">
           {/* Fix #7: removed animate-pulse — decorative icon, not a loading indicator */}
@@ -95,7 +95,7 @@ export default function Testimonials() {
           <span className="text-xs font-mono text-accent-purple tracking-widest uppercase">{/* HACKER EXPERIENCES */}</span>
           <h2
             id={sectionHeadingId}
-            className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight mt-2 mb-4"
+            className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight mt-2 mb-4"
           >
             WHAT THE COMMUNITY SAYS
           </h2>
@@ -111,7 +111,7 @@ export default function Testimonials() {
           onMouseLeave={() => setIsPaused(false)}
           onFocus={() => setIsPaused(true)}
           onBlur={() => setIsPaused(false)}
-          className="relative px-6 sm:px-16 py-14 rounded-[16px] glass-panel border border-transparent overflow-hidden shadow-2xl min-h-[300px] flex flex-col justify-between"
+          className="relative px-6 sm:px-16 lg:px-20 py-14 rounded-[16px] glass-panel border border-transparent overflow-hidden shadow-2xl min-h-[300px] flex flex-col justify-between"
         >
           {/* Spotlight background highlight */}
           <div

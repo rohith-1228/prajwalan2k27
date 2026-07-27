@@ -92,7 +92,7 @@ export default function Stats() {
         {/* Header Block */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="text-xs font-mono text-accent-cyan tracking-widest uppercase block">// HISTORICAL FOOTPRINT</span>
-          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mt-4 mb-6 text-center leading-tight">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight mt-4 mb-6 text-center leading-tight">
             PRAJWALAN IN NUMBERS
           </h2>
           <p className="editorial-p text-gray-400 max-w-[720px] mx-auto text-center">
@@ -100,7 +100,7 @@ export default function Stats() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10 xl:gap-12">
           {statistics.map((stat) => (
             <div
               key={stat.label}

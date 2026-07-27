@@ -16,7 +16,7 @@ export default function WhyParticipate() {
         {/* Header Block */}
         <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20 flex flex-col items-center">
           <span className="text-xs font-mono text-accent-cyan tracking-widest uppercase block">// PERKS & REWARDS</span>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight mt-4 mb-6 text-center leading-tight">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight mt-4 mb-6 text-center leading-tight">
             WHY CODESPRINT IN
             <br />
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-accent-cyan via-accent-blue to-accent-purple text-glow-cyan">
@@ -29,7 +29,7 @@ export default function WhyParticipate() {
         </div>
 
         {/* Bento Grid: 3-column asymmetric layout */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10 xl:gap-12">
 
           {/* 1. Cash Prizes - Row 1, Span 2 (Large Highlight) */}
           <motion.div

@@ -31,7 +31,7 @@ export default function Sponsors() {
           </div>
           <span className="text-xs font-mono text-accent-cyan tracking-widest uppercase block">// ALIGNMENTS</span>
           {/* Fix #4: mb-12 → mb-4 so heading and description paragraph are grouped tightly */}
-          <h2 id={headingId} className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight mt-4 mb-6 text-center leading-tight">
+          <h2 id={headingId} className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight mt-4 mb-6 text-center leading-tight">
             VALUED PARTNERS &
             <br />
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-accent-cyan via-accent-blue to-accent-purple text-glow-cyan">
@@ -48,7 +48,7 @@ export default function Sponsors() {
           {/* Fix #7: h4 → h3 to avoid skipping a heading level after the h2 above */}
           <h3 className="text-center text-xs font-mono tracking-widest text-accent-cyan uppercase mb-10">// Platinum Sponsors</h3>
           {/* Fix #5: grid wrapper is now a ul — gives correct list semantics for screen readers */}
-          <ul className="grid grid-cols-3 gap-8 w-full max-w-4xl mx-auto justify-items-center place-items-center list-none">
+          <ul className="grid grid-cols-3 gap-8 lg:gap-10 xl:gap-12 w-full max-w-4xl mx-auto justify-items-center place-items-center list-none">
             {platinum.map((plat) => (
               // Fix #5: motion.li preserves all existing Framer Motion behaviour on a semantic list item
               // Fix #8: transition-all → transition-[color,border-color,box-shadow] so CSS transitions
@@ -56,7 +56,7 @@ export default function Sponsors() {
               <motion.li
                 key={plat}
                 whileHover={{ scale: 1.04 }}
-                className="w-full h-28 rounded-[24px] glass-card border border-accent-cyan/15 flex items-center justify-center font-black tracking-widest text-2xl text-gray-400 hover:text-white transition-[color,border-color,box-shadow] shadow-[0_0_30px_rgba(0,0,0,0.3)] hover:shadow-[0_0_40px_rgba(0,243,255,0.12)] hover:border-accent-cyan/40 group relative overflow-hidden select-none"
+                className="w-full h-28 rounded-[16px] glass-card border border-accent-cyan/15 flex items-center justify-center font-black tracking-widest text-2xl text-gray-400 hover:text-white transition-[color,border-color,box-shadow] shadow-[0_0_30px_rgba(0,0,0,0.3)] hover:shadow-[0_0_40px_rgba(0,243,255,0.12)] hover:border-accent-cyan/40 group relative overflow-hidden select-none"
               >
                 {/* Glowing cyan hover overlay */}
                 <div className="absolute inset-0 bg-gradient-to-tr from-accent-cyan/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -79,7 +79,7 @@ export default function Sponsors() {
               <motion.li
                 key={item}
                 whileHover={{ scale: 1.04 }}
-                className="w-full sm:w-[calc(50%-16px)] md:w-[calc(33.333%-21.33px)] lg:w-[calc(20%-25.6px)] h-20 rounded-[20px] glass-card border border-white/[0.04] flex items-center justify-center font-bold tracking-wider text-sm text-gray-500 hover:text-accent-blue hover:border-accent-blue/35 transition-[color,border-color] select-none relative group"
+                className="w-full sm:w-[calc(50%-16px)] md:w-[calc(33.333%-21.33px)] lg:w-[calc(20%-25.6px)] h-20 rounded-[16px] glass-card border border-white/[0.04] flex items-center justify-center font-bold tracking-wider text-sm text-gray-500 hover:text-accent-blue hover:border-accent-blue/35 transition-[color,border-color] select-none relative group"
               >
                 <div className="absolute inset-0 bg-gradient-to-tr from-accent-blue/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
                 {item}
@@ -99,7 +99,7 @@ export default function Sponsors() {
               <motion.li
                 key={item}
                 whileHover={{ scale: 1.04 }}
-                className="w-full sm:w-[calc(50%-16px)] md:w-[calc(33.333%-21.33px)] lg:w-[calc(20%-25.6px)] h-20 rounded-[20px] glass-card border border-white/[0.04] flex items-center justify-center font-bold tracking-wider text-sm text-gray-500 hover:text-accent-purple hover:border-accent-purple/35 transition-[color,border-color] select-none relative group"
+                className="w-full sm:w-[calc(50%-16px)] md:w-[calc(33.333%-21.33px)] lg:w-[calc(20%-25.6px)] h-20 rounded-[16px] glass-card border border-white/[0.04] flex items-center justify-center font-bold tracking-wider text-sm text-gray-500 hover:text-accent-purple hover:border-accent-purple/35 transition-[color,border-color] select-none relative group"
               >
                 <div className="absolute inset-0 bg-gradient-to-tr from-accent-purple/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
                 {item}

@@ -176,7 +176,7 @@ export default function Gallery() {
           {/* Fix #6: mb-12 → mb-0; the flex gap on the parent already handles column spacing */}
           <h2
             id={sectionHeadingId}
-            className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight mt-4 mb-6 leading-tight"
+            className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight mt-4 mb-6 leading-tight"
           >
             VISUAL RECAP OF
             <br />
@@ -190,7 +190,7 @@ export default function Gallery() {
         </div>
 
         {/* Structured CSS Grid Layout */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10 xl:gap-12">
           {galleryItems.map((item, idx) => (
             // Fix #4: motion.button is natively keyboard-accessible and focusable.
             //         Preserves all existing Framer Motion behaviour.
@@ -206,7 +206,7 @@ export default function Gallery() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.05 }}
               onClick={(e) => openDialog(idx, e.currentTarget)}
-              className="relative w-full aspect-video rounded-[24px] border border-transparent glass-panel overflow-hidden group cursor-pointer hover:border-accent-cyan/35 transition-[border-color,box-shadow] duration-300 shadow-[0_0_20px_rgba(0,0,0,0.2)] text-left"
+              className="relative w-full aspect-video rounded-[16px] border border-transparent glass-panel overflow-hidden group cursor-pointer hover:border-accent-cyan/35 transition-[border-color,box-shadow] duration-300 shadow-[0_0_20px_rgba(0,0,0,0.2)] text-left"
             >
               {/* Graphic Capture Pattern */}
               {/* Fix #12: aria-hidden — decorative placeholder, not meaningful content */}
@@ -214,7 +214,7 @@ export default function Gallery() {
                 aria-hidden="true"
                 className={`absolute inset-0 bg-gradient-to-br ${item.bgGradient} flex items-center justify-center`}
               >
-                <div className="w-[85%] h-[80%] opacity-15 border border-dashed border-gray-600 rounded-[24px] flex flex-col justify-center items-center font-mono text-[9px] text-gray-500 gap-1 group-hover:opacity-25 transition-opacity duration-300 select-none">
+                <div className="w-[85%] h-[80%] opacity-15 border border-dashed border-gray-600 rounded-[16px] flex flex-col justify-center items-center font-mono text-[9px] text-gray-500 gap-1 group-hover:opacity-25 transition-opacity duration-300 select-none">
                   <span>[ GRAPHIC CAPTURE ]</span>
                   <span>milestone_id_0{idx + 1}</span>
                   <span>res_1080p.raw</span>

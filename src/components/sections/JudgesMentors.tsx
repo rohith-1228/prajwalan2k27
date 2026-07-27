@@ -70,7 +70,7 @@ export default function JudgesMentors() {
             <Users className="w-8 h-8" />
           </div>
           <span className="text-xs font-mono text-accent-cyan tracking-widest uppercase block">// EXPERTS GRID</span>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight mt-4 mb-6 text-center leading-tight">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight mt-4 mb-6 text-center leading-tight">
             EVALUATORS &
             <br />
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-accent-cyan via-accent-blue to-accent-purple text-glow-cyan">
@@ -82,7 +82,7 @@ export default function JudgesMentors() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10 xl:gap-12">
           {people.map((person, idx) => (
             <motion.div
               key={person.name}

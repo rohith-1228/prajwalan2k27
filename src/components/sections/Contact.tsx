@@ -37,27 +37,26 @@ export default function Contact() {
       <div className="max-w-[1440px] w-full mx-auto px-6 md:px-12 relative z-10">
 
         {/* Header Block */}
-        <div className="max-w-3xl mb-16">
-          <span className="text-xs font-mono text-accent-cyan tracking-widest uppercase">{/* COMMUNICATIONS */}</span>
-          {/* Fix #2: mb-12 → mb-4 so heading and description paragraph are grouped tightly */}
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight mt-4 mb-4">
+        <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20 flex flex-col items-center">
+          <span className="text-xs font-mono text-accent-cyan tracking-widest uppercase block">// COMMUNICATIONS</span>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight mt-4 mb-6 text-center leading-tight">
             CONNECT WITH THE
             <br />
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-accent-cyan via-accent-blue to-accent-purple text-glow-cyan">
               ORGANIZING TEAM
             </span>
           </h2>
-          <p className="editorial-p text-gray-400 max-w-[650px]">
+          <p className="editorial-p text-gray-400 max-w-[720px] mx-auto text-center">
             Need directions to the SRKR CSE block? Want to request sponsorship slots or submit questions? Push your details below.
           </p>
         </div>
 
         {/* 1. Contact Information Row (3-column layout) */}
         {/* Fix #3: removed mt-20 from the grid below — mb-24 here is the sole separator between rows */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24 lg:gap-10 xl:gap-12">
 
           {/* Address */}
-          <div className="flex gap-5 p-8 rounded-[24px] glass-panel border border-white/[0.04] bg-[#0b1120]/45 h-full">
+          <div className="flex gap-5 p-8 rounded-[16px] glass-panel border border-white/[0.04] bg-[#0b1120]/45 h-full">
             <div className="p-3.5 bg-white/5 border border-white/10 text-accent-cyan rounded-2xl flex-shrink-0 h-fit">
               <MapPin className="w-6 h-6" />
             </div>
@@ -72,7 +71,7 @@ export default function Contact() {
           </div>
 
           {/* Email */}
-          <div className="flex gap-5 p-8 rounded-[24px] glass-panel border border-white/[0.04] bg-[#0b1120]/45 h-full">
+          <div className="flex gap-5 p-8 rounded-[16px] glass-panel border border-white/[0.04] bg-[#0b1120]/45 h-full">
             <div className="p-3.5 bg-white/5 border border-white/10 text-accent-blue rounded-2xl flex-shrink-0 h-fit">
               <Mail className="w-6 h-6" />
             </div>
@@ -85,7 +84,7 @@ export default function Contact() {
           </div>
 
           {/* Phone */}
-          <div className="flex gap-5 p-8 rounded-[24px] glass-panel border border-white/[0.04] bg-[#0b1120]/45 h-full">
+          <div className="flex gap-5 p-8 rounded-[16px] glass-panel border border-white/[0.04] bg-[#0b1120]/45 h-full">
             <div className="p-3.5 bg-white/5 border border-white/10 text-accent-purple rounded-2xl flex-shrink-0 h-fit">
               <Phone className="w-6 h-6" />
             </div>
@@ -101,11 +100,11 @@ export default function Contact() {
 
         {/* 2. Map and Form Row (Split layout) */}
         {/* Fix #3: removed mt-20 — mb-24 on the row above is the sole vertical separator */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 xl:gap-24 items-start">
 
           {/* Map Box: lg:col-span-5 */}
           <div className="lg:col-span-5">
-            <div className="rounded-[24px] overflow-hidden border border-white/[0.04] shadow-[0_0_20px_rgba(0,0,0,0.3)] h-[340px]">
+            <div className="rounded-[16px] overflow-hidden border border-white/[0.04] shadow-[0_0_20px_rgba(0,0,0,0.3)] h-[340px]">
               <iframe
                 src="https://maps.google.com/maps?q=SRKR+Engineering+College,Bhimavaram,Andhra+Pradesh&t=&z=16&ie=UTF8&iwloc=&output=embed"
                 width="100%"
@@ -121,7 +120,7 @@ export default function Contact() {
 
           {/* Form Box: lg:col-span-7 */}
           <div className="lg:col-span-7">
-            <div className="p-8 sm:p-12 rounded-[24px] glass-panel border border-white/[0.04] bg-[#0b1120]/30 flex flex-col justify-between shadow-[0_0_30px_rgba(0,0,0,0.15)]">
+            <div className="p-8 sm:p-12 rounded-[16px] glass-panel border border-white/[0.04] bg-[#0b1120]/30 flex flex-col justify-between shadow-[0_0_30px_rgba(0,0,0,0.15)]">
 
               {status === "success" ? (
                 <div className="flex flex-col items-center justify-center text-center py-16 gap-6">
