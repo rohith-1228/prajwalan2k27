@@ -231,9 +231,15 @@ export default function Themes() {
                     </div>
 
                     {/* Right/Bottom Code block column */}
-                    <div className={`bg-[#050817] p-4 rounded-2xl border border-white/5 font-mono text-[10px] text-accent-blue/80 overflow-x-auto relative select-none min-w-0 ${
-                      isWideOpen ? "w-full md:w-80 flex-shrink-0" : "w-full"
-                    }`}>
+                    <div
+                      className={`bg-[#050817] p-4 pb-6 rounded-2xl border border-white/5 font-mono text-xs text-slate-400/30 overflow-x-auto relative select-none min-w-0 ${
+                        isWideOpen ? "w-full md:w-80 flex-shrink-0" : "w-full"
+                      }`}
+                      style={{
+                        WebkitMaskImage: "linear-gradient(to right, transparent, black 15%, black 85%, transparent)",
+                        maskImage: "linear-gradient(to right, transparent, black 15%, black 85%, transparent)"
+                      }}
+                    >
                       <div className={`absolute top-3 right-3 w-2 h-2 rounded-full animate-pulse ${theme.pulseClass}`} />
                       <pre className="block w-full overflow-x-auto whitespace-pre leading-relaxed">{theme.code}</pre>
                     </div>
