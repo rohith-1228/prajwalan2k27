@@ -1,0 +1,21 @@
+{
+  "name": "Prajwalan 2K27",
+  "short_name": "Prajwalan",
+  "description": "National Level Hackathon by ACE, SRKR Engineering College",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#050816",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}
